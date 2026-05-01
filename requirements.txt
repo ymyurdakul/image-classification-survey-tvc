@@ -1,0 +1,28 @@
+# Core deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+timm>=0.9.12
+
+# Classical machine learning and image features
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.3
+scikit-image>=0.22
+opencv-python>=4.8
+Pillow>=10.0
+
+# Configuration and logging
+pyyaml>=6.0
+tqdm>=4.66
+tensorboard>=2.15
+
+# Augmentation libraries (used by the augmentation/ module)
+albumentations>=1.3.1
+
+# Evaluation utilities
+matplotlib>=3.7
+seaborn>=0.13
+pandas>=2.1
+
+# Reproducibility
+torchmetrics>=1.2

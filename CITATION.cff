@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Image Classification Survey — Reference Implementations (companion code for The Visual Computer submission)"
+message: "If you use this software, please cite the accompanying survey."
+type: software
+authors:
+  - family-names: "Yurdakul"
+    given-names: "Mustafa"
+    affiliation: "Kırıkkale University"
+    email: "mustafayurdakul@kku.edu.tr"
+repository-code: "https://github.com/myurdakul/image-classification-survey-tvc"
+license: MIT
+keywords:
+  - image-classification
+  - vision-transformer
+  - cnn
+  - visual-computing
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "From Handcrafted Features to Vision Transformers: A Multi-Domain Survey of Image Classification Architectures, Datasets, and Applications in Visual Computing"
+  authors:
+    - family-names: "Yurdakul"
+      given-names: "Mustafa"
+  journal: "The Visual Computer"
+  year: 2026
+  notes: "Under review"
